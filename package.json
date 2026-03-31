@@ -1,0 +1,22 @@
+{
+	"name": "streamdeck-rewind",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "rollup -c",
+		"watch": "rollup -c -w"
+	},
+	"dependencies": {
+		"@elgato/streamdeck": "^2.0.0"
+	},
+	"devDependencies": {
+		"@rollup/plugin-commonjs": "^29.0.2",
+		"@rollup/plugin-node-resolve": "^16.0.0",
+		"@rollup/plugin-typescript": "^12.0.0",
+		"@types/node": "^25.5.0",
+		"rollup": "^4.0.0",
+		"tslib": "^2.8.0",
+		"typescript": "^5.7.0"
+	}
+}

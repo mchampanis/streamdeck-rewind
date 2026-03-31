@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.streamDeckPlugin
+ONGOING.md
+
+# Build output
+.sdPlugin/bin/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,106 @@
+{
+	"Name": "Rewind",
+	"Version": "0.1.0",
+	"Author": "Michael Champanis",
+	"Description": "Control the rewind rolling audio buffer daemon. Capture, remix, and replay audio clips.",
+	"UUID": "com.mchampanis.rewind",
+	"Icon": "imgs/plugin",
+	"CodePath": "bin/plugin.js",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"Actions": [
+		{
+			"Name": "Clip",
+			"UUID": "com.mchampanis.rewind.clip",
+			"Icon": "imgs/clip",
+			"Tooltip": "Capture the last N seconds of audio from the ring buffer",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/clip",
+					"TitleAlignment": "bottom",
+					"FontSize": "14"
+				}
+			],
+			"PropertyInspectorPath": "ui/clip.html",
+			"SupportedInMultiActions": true
+		},
+		{
+			"Name": "Clip Voice",
+			"UUID": "com.mchampanis.rewind.clip-voice",
+			"Icon": "imgs/clip-voice",
+			"Tooltip": "Capture audio with voice activity detection (silence trimmed)",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/clip-voice",
+					"TitleAlignment": "bottom",
+					"FontSize": "14"
+				}
+			],
+			"PropertyInspectorPath": "ui/clip-voice.html",
+			"SupportedInMultiActions": true
+		},
+		{
+			"Name": "Play / Stop",
+			"UUID": "com.mchampanis.rewind.play-stop",
+			"Icon": "imgs/play",
+			"Tooltip": "Play or stop the active clip",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/play",
+					"Name": "Play"
+				},
+				{
+					"Image": "imgs/stop",
+					"Name": "Stop"
+				}
+			],
+			"SupportedInMultiActions": true
+		},
+		{
+			"Name": "Save",
+			"UUID": "com.mchampanis.rewind.save",
+			"Icon": "imgs/save",
+			"Tooltip": "Save the active clip as a WAV file",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/save",
+					"TitleAlignment": "bottom",
+					"FontSize": "14"
+				}
+			],
+			"SupportedInMultiActions": true
+		},
+		{
+			"Name": "Effect",
+			"UUID": "com.mchampanis.rewind.effect",
+			"Icon": "imgs/effect",
+			"Tooltip": "Apply a yassify effect preset to the active clip",
+			"Controllers": ["Keypad"],
+			"States": [
+				{
+					"Image": "imgs/effect",
+					"TitleAlignment": "bottom",
+					"FontSize": "14"
+				}
+			],
+			"PropertyInspectorPath": "ui/effect.html",
+			"SupportedInMultiActions": true
+		}
+	]
+}
